@@ -26,3 +26,8 @@ void print_triangle(int leftCol, int size)
   }
 }
 
+void print_arrow(void) {
+  print_triangle(0, 7);
+  print_square(5, 5);
+}
+
