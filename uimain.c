@@ -7,7 +7,7 @@ int main()
 
   while (1) { // Infinite while loop
 
-    fputs("Select which shape you want to print (Arrow = t, Square = s, Chars = c) or 'q' to quit\n> ", stdout);
+    fputs("Select which shape you want to print (Arrow = t, Square = s, Chars = c, Chars8x12 = d) or 'q' to quit\n> ", stdout);
     fflush(stdout);		/* stdout only flushes automatically on \n */
     int c;
     while ((c = getchar()) == '\n'); /* ignore newlines */
@@ -26,8 +26,13 @@ int main()
       break;
     case 'c':
       puts("You selected chars:");
-      for (char c = 'a'; c < 'd'; c++)
+      for (char c = 'a'; c < 'g'; c++)
 	print_char_5x7(c);
+      break;
+    case 'd':
+      puts("You selected chars 8x12:");
+      for (char c = 'a'; c < 'g'; c++)
+	print_char_8x12(c);
       break;
     case 'q':
       puts("Bye!");

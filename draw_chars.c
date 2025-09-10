@@ -14,3 +14,17 @@ void print_char_5x7(char c)
   }
   putchar('\n');
 }
+
+void print_char_8x12(char c)
+{
+  c -= 0x20;
+  for (int i = 0; i < 12; i++) {
+    for (char j = 0; j < 8; j++) {
+      unsigned short byte = font_8x12[c][i];
+      unsigned short mask = 1 << (7-j);
+      putchar((byte & mask) ? '*' : ' ');
+    }
+    putchar('\n');
+  }
+  putchar('\n');
+}
